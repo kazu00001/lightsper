@@ -4,14 +4,14 @@
 
 <p align="center">
   <a href="https://github.com/kazu00001/lightsper/releases/latest/download/Lightsper-setup.exe">
-    <img src="assets/download.svg" alt="Descargar para Windows" width="320">
+    <img src="assets/download.svg" alt="Descargar para Windows" width="336">
   </a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/kazu00001/lightsper/releases/latest"><img alt="Última versión" src="https://img.shields.io/github/v/release/kazu00001/lightsper?style=flat-square&label=versi%C3%B3n&color=f3a63c&labelColor=2b211b"></a>
-  <img alt="Windows 10 y 11" src="https://img.shields.io/badge/Windows-10%20%C2%B7%2011-f3a63c?style=flat-square&labelColor=2b211b">
-  <a href="https://github.com/kazu00001/lightsper/releases"><img alt="Descargas" src="https://img.shields.io/github/downloads/kazu00001/lightsper/total?style=flat-square&label=descargas&color=f3a63c&labelColor=2b211b"></a>
+  <a href="https://github.com/kazu00001/lightsper/releases/latest"><img alt="Última versión" src="https://img.shields.io/github/v/release/kazu00001/lightsper?style=flat-square&label=versi%C3%B3n&color=54e0d0&labelColor=141416"></a>
+  <img alt="Windows 10 y 11" src="https://img.shields.io/badge/Windows-10%20%C2%B7%2011-54e0d0?style=flat-square&labelColor=141416">
+  <a href="https://github.com/kazu00001/lightsper/releases"><img alt="Descargas" src="https://img.shields.io/github/downloads/kazu00001/lightsper/total?style=flat-square&label=descargas&color=54e0d0&labelColor=141416"></a>
 </p>
 
 <p align="center">
@@ -27,31 +27,31 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>🎙️ Dictado</h3>
-      Apretás el atajo, hablás y el texto se pega en la app que tengas abierta: el chat, el mail o el documento. Corrige las palabras que siempre se equivocan con tu <b>diccionario personal</b>.
+      <h3><img src="assets/icons/dictado.svg" width="28" height="28" align="absmiddle" alt=""> Dictado</h3>
+      Apretás el atajo, hablás y el texto se pega en la app que tengas abierta: el chat, el mail o el documento. Mientras hablás, una isla negra arriba de la pantalla sigue tu voz con su borde de luz. Corrige las palabras que siempre se equivocan con tu <b>diccionario personal</b>.
     </td>
     <td width="50%" valign="top">
-      <h3>📸 Capturas</h3>
+      <h3><img src="assets/icons/capturas.svg" width="28" height="28" align="absmiddle" alt=""> Capturas</h3>
       Elegís un área o la pantalla entera, y la captura queda lista para copiar, guardar o compartir.
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>🎬 Grabación de pantalla</h3>
+      <h3><img src="assets/icons/grabacion.svg" width="28" height="28" align="absmiddle" alt=""> Grabación de pantalla</h3>
       Grabás la pantalla con tu voz y, si querés, Lightsper transcribe lo que dijiste. Apretás el atajo para empezar y otra vez para terminar.
     </td>
     <td width="50%" valign="top">
-      <h3>⏪ Grabación hacia atrás</h3>
+      <h3><img src="assets/icons/hacia-atras.svg" width="28" height="28" align="absmiddle" alt=""> Grabación hacia atrás</h3>
       ¿Pasó algo que querías tener grabado? Un atajo guarda los últimos segundos de lo que estaba en pantalla.
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>📋 Portapapeles</h3>
+      <h3><img src="assets/icons/portapapeles.svg" width="28" height="28" align="absmiddle" alt=""> Portapapeles</h3>
       Todo lo que copiás queda guardado en tu PC: textos, imágenes y archivos. Lo buscás y lo volvés a pegar cuando lo necesites.
     </td>
     <td width="50%" valign="top">
-      <h3>🗂️ Historial</h3>
+      <h3><img src="assets/icons/historial.svg" width="28" height="28" align="absmiddle" alt=""> Historial</h3>
       Tus transcripciones, capturas y videos, todos en un mismo lugar.
     </td>
   </tr>

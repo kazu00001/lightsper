@@ -1,51 +1,88 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="440" viewBox="0 0 1280 440" role="img" aria-label="Lightsper: dictá, capturá y grabá en Windows">
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#2b211b"/>
-      <stop offset="1" stop-color="#1c1612"/>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#141416"/>
+      <stop offset="1" stop-color="#0a0a0b"/>
     </linearGradient>
-    <radialGradient id="glow" cx="0.22" cy="0.5" r="0.5">
-      <stop offset="0" stop-color="#f6b04a" stop-opacity="0.22"/>
-      <stop offset="1" stop-color="#f6b04a" stop-opacity="0"/>
+    <radialGradient id="glow" cx="0.74" cy="0.42" r="0.5">
+      <stop offset="0" stop-color="#54e0d0" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#54e0d0" stop-opacity="0"/>
     </radialGradient>
+    <linearGradient id="lip" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#54e0d0" stop-opacity="0"/>
+      <stop offset="0.35" stop-color="#8ff2e6"/>
+      <stop offset="0.5" stop-color="#e9fffc"/>
+      <stop offset="0.65" stop-color="#8ff2e6"/>
+      <stop offset="1" stop-color="#54e0d0" stop-opacity="0"/>
+    </linearGradient>
     <linearGradient id="tile" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#3a2e26"/>
-      <stop offset="1" stop-color="#271e18"/>
+      <stop offset="0" stop-color="#1c1c20"/>
+      <stop offset="1" stop-color="#0a0a0b"/>
+    </linearGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0.06"/>
     </linearGradient>
     <linearGradient id="stem" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#ffc35e"/>
-      <stop offset="1" stop-color="#f3a63c"/>
+      <stop offset="0" stop-color="#b8fff5"/>
+      <stop offset="1" stop-color="#54e0d0"/>
     </linearGradient>
-    <linearGradient id="foot" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#f3a63c"/>
-      <stop offset="0.55" stop-color="#e8962f" stop-opacity="0.85"/>
-      <stop offset="1" stop-color="#e8962f" stop-opacity="0"/>
+    <linearGradient id="foot" gradientUnits="userSpaceOnUse" x1="19" y1="0" x2="54" y2="0">
+      <stop offset="0" stop-color="#54e0d0"/>
+      <stop offset="0.25" stop-color="#54e0d0" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#54e0d0" stop-opacity="0"/>
     </linearGradient>
+    <linearGradient id="bar" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#b8fff5"/>
+      <stop offset="1" stop-color="#2fbfae"/>
+    </linearGradient>
+    <filter id="blur" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="2.4"/></filter>
+    <filter id="soft" x="-20%" y="-200%" width="140%" height="500%"><feGaussianBlur stdDeviation="6"/></filter>
   </defs>
 
   <rect width="1280" height="440" rx="28" fill="url(#bg)"/>
   <rect width="1280" height="440" rx="28" fill="url(#glow)"/>
+  <rect x="0.75" y="0.75" width="1278.5" height="438.5" rx="27.25" fill="none" stroke="#ffffff" stroke-opacity="0.07" stroke-width="1.5"/>
+  <!-- the lit top edge, the app's light -->
+  <rect x="240" y="0" width="800" height="3" rx="1.5" fill="url(#lip)" filter="url(#soft)" opacity="0.9"/>
+  <rect x="240" y="0" width="800" height="2" rx="1" fill="url(#lip)"/>
 
-  <!-- sound bars, a quiet nod to dictation -->
-  <g fill="#f6b04a" opacity="0.10">
-    <rect x="1010" y="196" width="10" height="48" rx="5"/>
-    <rect x="1034" y="168" width="10" height="104" rx="5"/>
-    <rect x="1058" y="138" width="10" height="164" rx="5"/>
-    <rect x="1082" y="176" width="10" height="88" rx="5"/>
-    <rect x="1106" y="152" width="10" height="136" rx="5"/>
-    <rect x="1130" y="186" width="10" height="68" rx="5"/>
-    <rect x="1154" y="204" width="10" height="32" rx="5"/>
-  </g>
-
-  <!-- app tile -->
-  <g transform="translate(150 110)">
-    <rect width="220" height="220" rx="52" fill="url(#tile)" stroke="#4a3b30" stroke-width="3"/>
-    <rect x="62" y="40" width="34" height="140" rx="17" fill="url(#stem)"/>
-    <rect x="62" y="146" width="118" height="34" rx="17" fill="url(#foot)"/>
+  <!-- app tile: the Lightsper mark -->
+  <g transform="translate(120 120)">
+    <g transform="scale(3.125)">
+      <rect x="2" y="2" width="60" height="60" rx="16" fill="url(#tile)"/>
+      <rect x="2.75" y="2.75" width="58.5" height="58.5" rx="15.25" fill="none" stroke="url(#edge)" stroke-width="1.5"/>
+      <g transform="translate(4 2) scale(0.875)">
+        <g filter="url(#blur)" opacity="0.55">
+          <path d="M15 15h8v28h31v8H19a4 4 0 0 1-4-4z" fill="url(#foot)"/>
+          <path d="M15 15a4 4 0 0 1 8 0v32h-8z" fill="#54e0d0"/>
+        </g>
+        <path d="M15 15h8v28h31v8H19a4 4 0 0 1-4-4z" fill="url(#foot)"/>
+        <path d="M15 15a4 4 0 0 1 8 0v32h-8z" fill="url(#stem)"/>
+      </g>
+    </g>
   </g>
 
   <!-- wordmark -->
-  <text x="430" y="212" font-family="Segoe UI Variable Display, Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="96" font-weight="700" fill="#fbefe0" letter-spacing="-2">Lightsper</text>
-  <text x="434" y="270" font-family="Segoe UI Variable Text, Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="32" fill="#d9c4ad">Dictá, capturá y grabá en Windows.</text>
-  <text x="434" y="314" font-family="Segoe UI Variable Text, Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="32" fill="#a8927d">Todo con un atajo de teclado.</text>
+  <text x="370" y="208" font-family="Segoe UI Variable Display, Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="92" font-weight="700" fill="#f3f4f5" letter-spacing="-2">Lightsper</text>
+  <text x="374" y="262" font-family="Segoe UI Variable Text, Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="30" fill="#c9cdd1">Dictá, capturá y grabá en Windows.</text>
+  <text x="374" y="304" font-family="Segoe UI Variable Text, Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="30" fill="#7f868d">Todo con un atajo de teclado.</text>
+
+  <!-- the dictation island: a black pill whose turquoise edge follows the voice -->
+  <g transform="translate(900 186)">
+    <rect x="-4" y="-4" width="268" height="76" rx="38" fill="none" stroke="#54e0d0" stroke-width="6" opacity="0.35" filter="url(#soft)"/>
+    <rect width="260" height="68" rx="34" fill="#000"/>
+    <rect x="0.75" y="0.75" width="258.5" height="66.5" rx="33.25" fill="none" stroke="#54e0d0" stroke-width="1.5"/>
+    <g fill="url(#bar)">
+      <rect x="62" y="28" width="8" height="12" rx="4"/>
+      <rect x="80" y="20" width="8" height="28" rx="4"/>
+      <rect x="98" y="12" width="8" height="44" rx="4"/>
+      <rect x="116" y="18" width="8" height="32" rx="4"/>
+      <rect x="134" y="8" width="8" height="52" rx="4"/>
+      <rect x="152" y="16" width="8" height="36" rx="4"/>
+      <rect x="170" y="24" width="8" height="20" rx="4"/>
+      <rect x="188" y="29" width="8" height="10" rx="4"/>
+    </g>
+    <circle cx="34" cy="34" r="6" fill="none" stroke="#8ff2e6" stroke-width="2"/>
+  </g>
 </svg>
