@@ -71,7 +71,7 @@
 Nueve extras para usar Lightsper a tu manera. **Vienen todos apagados**: prendé solo los que quieras en **Configuración → Funciones opcionales**. Cada uno explica qué hace, qué atajo usa y si manda algo a Groq.
 
 <p align="center">
-  <img src="assets/shots/opcionales.png" alt="La sección Funciones opcionales de Lightsper" width="82%">
+  <img src="assets/shots/funciones-opcionales.png" alt="La sección Funciones opcionales de Lightsper" width="82%">
 </p>
 
 | | Función | Qué hace |
