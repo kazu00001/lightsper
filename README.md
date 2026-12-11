@@ -9,9 +9,9 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/kazu00001/lightsper/releases/latest"><img alt="Última versión" src="https://img.shields.io/github/v/release/kazu00001/lightsper?style=flat-square&label=versi%C3%B3n&color=54e0d0&labelColor=141416"></a>
+  <a href="https://github.com/kazu00001/lightsper/releases/latest"><img alt="Última versión" src="https://img.shields.io/github/v/release/kazu00001/lightsper?style=flat-square&label=versi%C3%B3n&color=54e0d0&labelColor=141416&cacheSeconds=300"></a>
   <img alt="Windows 10 y 11" src="https://img.shields.io/badge/Windows-10%20%C2%B7%2011-54e0d0?style=flat-square&labelColor=141416">
-  <a href="https://github.com/kazu00001/lightsper/releases"><img alt="Descargas" src="https://img.shields.io/github/downloads/kazu00001/lightsper/total?style=flat-square&label=descargas&color=54e0d0&labelColor=141416"></a>
+  <a href="https://github.com/kazu00001/lightsper/releases"><img alt="Descargas" src="https://img.shields.io/github/downloads/kazu00001/lightsper/total?style=flat-square&label=descargas&color=54e0d0&labelColor=141416&cacheSeconds=300"></a>
   <img alt="Gratis" src="https://img.shields.io/badge/precio-gratis-54e0d0?style=flat-square&labelColor=141416">
 </p>
 
