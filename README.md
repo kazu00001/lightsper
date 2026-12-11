@@ -24,7 +24,7 @@
 <br>
 
 <p align="center">
-  <img src="assets/shots/showcase.png" alt="La configuración de Lightsper y el menú de la bandeja, en negro mate con turquesa" width="100%">
+  <img src="assets/shots/showcase-isla.png" alt="La configuración de Lightsper y el menú de la bandeja, en negro mate con turquesa" width="100%">
 </p>
 
 <br>
